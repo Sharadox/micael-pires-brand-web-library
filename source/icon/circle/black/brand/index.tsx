@@ -1,0 +1,25 @@
+import type { SVGProps } from "react";
+
+/**
+ * `source/icon/circle/black/brand/index.svg` as inline SVG. Named `label` for assistive technology (hidden from it
+ * without one); other properties go to the `<svg>` (a `className`, a size).
+ *
+ * @example
+ * <IconCircleBlackBrand label="icon" className={styles.image} />
+ */
+export function IconCircleBlackBrand({ label, ...properties }: SVGProps<SVGSVGElement> & { label?: string }) {
+  const named = label ? { role: "img", "aria-label": label } : { "aria-hidden": true };
+  return (
+    <svg
+      viewBox="0 0 32 32"
+      fill="rgb(255 255 255)"
+      fillRule="evenodd"
+      stroke="none"
+      strokeWidth="0"
+      {...named}
+      {...properties}
+    >
+      <path d="M 1.999999911791 0 A 1.999999911791 1.999999911791 0 0 1 3.414213411791 0.585786411791 L 14 11.171573 L 14 2 A 2 2 0 0 1 16 0 L 23 0 A 9 9 0 0 1 27.790623 1.38095 L 28.585786588209 0.585786411791 A 1.999999911791 1.999999911791 0 0 1 30.000000088209 0 A 1.999999911791 1.999999911791 0 0 1 32 1.999999911791 L 32 30 A 2 2 0 0 1 30 32 A 2 2 0 0 1 28 30 L 28 16.483315 A 9 9 0 0 1 23 18 L 18 18 L 18 30 A 2 2 0 0 1 16 32 A 2 2 0 0 1 14 30 L 14 16.828427 L 4 6.828427 L 4 30 A 2 2 0 0 1 2 32 A 2 2 0 0 1 0 30 L 0 1.999999911791 A 1.999999911791 1.999999911791 0 0 1 1.999999911791 0 Z M 18 4 L 23 4 A 5 5 0 0 1 24.826157 4.345416 L 18 11.171573 Z M 27.654584 7.173843 A 5 5 0 0 1 23 14 L 20.828427 14 Z" />
+    </svg>
+  );
+}

@@ -1,12 +1,13 @@
 {
   "name": "@sharadox/micael-pires-brand-web-library",
   "version": "0.1.0",
-  "description": "The Micael Pires brand assets, generated, with a component for every SVG.",
+  "description": "The Micael Pires brand: every generated asset (icon, logotypes, name, email with QR codes, backgrounds, print cards) as SVG, PNG, favicon, PDF and text, with a React component for every SVG.",
   "private": false,
   "license": "SEE LICENSE IN LICENSE.md",
   "author": "Sharadox <contact@sharadox.com>",
   "type": "module",
   "exports": {
+    "./source/*": "./distribution/*",
     "./*/type": {
       "sharadox-source": "./source/*/type.ts",
       "types": "./distribution/*/type.d.ts"
@@ -23,7 +24,9 @@
   "files": [
     "distribution",
     "LICENSE.md",
-    "source/license"
+    "source/license",
+    "llms.txt",
+    "CHANGELOG.md"
   ],
   "sideEffects": [
     "**/*.css"
@@ -53,7 +56,8 @@
     "test:benchmark": "vitest bench --run --passWithNoTests",
     "documentation": "typedoc",
     "verify": "turbo run format:check lint type-check test:unit test:benchmark build",
-    "prepare": "turborepo-configuration library && (husky || true)"
+    "prepare": "turborepo-configuration library && (husky || true)",
+    "brand-generate": "brand-generate"
   },
   "lint-staged": {
     "*.{ts,tsx,js,mjs,cjs}": [
@@ -66,12 +70,13 @@
     "@sharadox/web-library": "^0.11.1"
   },
   "devDependencies": {
-    "@sharadox/es-lint-configuration-web-library": "^0.1.3",
-    "@sharadox/library-build-web-library": "^0.2.1",
-    "@sharadox/prettier-configuration-web-library": "^0.1.2",
-    "@sharadox/turborepo-configuration-web-library": "^0.1.4",
-    "@sharadox/type-script-configuration-web-library": "^0.2.3",
-    "@sharadox/vitest-configuration-web-library": "^0.2.1",
+    "@sharadox/brand-generator-web-library": "^0.2.1",
+    "@sharadox/es-lint-configuration-web-library": "^0.1.4",
+    "@sharadox/library-build-web-library": "^0.3.1",
+    "@sharadox/prettier-configuration-web-library": "^0.1.3",
+    "@sharadox/turborepo-configuration-web-library": "^0.1.5",
+    "@sharadox/type-script-configuration-web-library": "^0.2.4",
+    "@sharadox/vitest-configuration-web-library": "^0.2.2",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.6",
