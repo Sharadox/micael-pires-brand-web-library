@@ -1,6 +1,6 @@
 {
   "name": "@sharadox/micael-pires-brand-web-library",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The Micael Pires brand: every generated asset (icon, logotypes, name, email with QR codes, backgrounds, print cards) as SVG, PNG, favicon, PDF and text, with a React component for every SVG.",
   "private": false,
   "license": "SEE LICENSE IN LICENSE.md",
