@@ -16,7 +16,8 @@ proven byte-identical, and `source/generator/checksum.txt` started as their exac
 - `source/generator/input/`: the hand-drawn inputs (`icon/`, `name/`, `email/`; never changed but by the owner's
   drawing) and `index.json`, the brand's whole configuration (brand-generator-web-library's AGENTS.md documents every
   key); `source/generator/checksum.txt`: the SHA-256 of every generated file
-- **generated** (never edit by hand; `pnpm brand-generate`): `icon/`, `logotype/`, `background/`, `name/`, `email/`,
+- **generated** (never edit by hand; `pnpm brand-generate`): `icon/`, `logotype/`, `account-logotype/`,
+  `application-logotype/`, `account/name/`, `application/name/`, `background/`, `name/`, `email/`,
   `website/`, `text/separator/` and the character folders, each folder with its files and `index.tsx`
 - `source/brand-asset-check/`: the test that every generated file matches the checksum list and every component draws
   its SVG
@@ -32,6 +33,12 @@ Its configuration is Sharadox's (`sharadox-brand-web-library`'s `source/generato
 
 - no description and no product name phrases (no inputs);
 - the logotype adds nothing beside the name (`logotype.add` empty);
+- the applications' lockups (owner's decision, 2026-12-25): `logotype` is a list whose entries `account-logotype` and
+  `application-logotype` draw "[icon] Micael Pires / Account" and "[icon] Micael Pires / Application" (with a slash,
+  unlike a client's "[icon] Account"; Portuguese "Conta", "Aplicação") from the phrases `account/name` and
+  `application/name` (`input/<product>/name/english|portuguese/index.txt`), drawn exactly like the main logotype
+  (name style, gap 8, full scale), `left-to-right`, `square`, black and white, `parts: true` (the icon and the words as
+  two drawings, for two links);
 - business cards (`email` on `business-card`) in both color styles, left to right only.
 
 `print.producer` is `sharadox-brand-generator`, which keeps the PDFs as the Rust generator wrote them.
