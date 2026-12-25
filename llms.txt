@@ -2,7 +2,7 @@
 
 > The Micael Pires brand: hand-drawn inputs and configuration in source/generator/input/, and every generated asset (brand-generator-web-library) in source/<item>/… with index.svg, inkscape.svg, PNGs, favicon.ico, print PDFs (business cards), texts and an index.tsx React component per SVG.
 
-- Items: icon, name, logotype (icon + name in four directions), email (labeled with QR codes, business cards), website and email QR codes alone, background, text/separator, one folder per character
+- Items: icon, name, logotype (icon + name in four directions), account-logotype and application-logotype ("[icon] Micael Pires / Account|Application", English and Portuguese "Conta|Aplicação", left-to-right square black|white, with part/icon and part/phrase for two links: account-logotype/left-to-right/name/<english|portuguese>/left-to-right/sans-serif/emphasis/emphasis/square/<black|white>/brand[/part/icon|/part/phrase]), account/name and application/name phrases, email (labeled with QR codes, business cards), website and email QR codes alone, background, text/separator, one folder per character
 - Files: @sharadox/micael-pires-brand-web-library/source/<path>/index.svg|index.png|favicon.ico|index.pdf (package folder distribution/<path>/); sites serve them at <domain>/source/<path>, copied into public/source/, never as pages
 - Components: @sharadox/micael-pires-brand-web-library/<path> exports <PascalCase of the path>({ label?, ...svgProps }), e.g. icon/rounded/inherit/brand → IconRoundedInheritBrand; label → role img + aria-label, none → aria-hidden; inherit assets use light-dark() colors
 - Regenerate: pnpm brand-generate (Inkscape, ImageMagick, Geist); source/generator/checksum.txt lists the SHA-256 of every generated file, checked by source/brand-asset-check

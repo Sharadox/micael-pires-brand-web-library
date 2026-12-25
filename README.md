@@ -23,9 +23,12 @@ typeface, weight, casing, corner style, color style, palette, then `add/backgrou
 - `index.pdf` on print canvases (PDF/X-1a, CMYK, with bleed); `index.txt` for the phrases;
 - `index.tsx`: the SVG as a React component, named after its path.
 
-The items: `icon/`, `name/`, `logotype/` (the icon and the name in four directions), `email/` (with its labeled QR codes
+The items: `icon/`, `name/`, `logotype/` (the icon and the name in four directions), `account-logotype/` and
+`application-logotype/` (the lockups of the Micael Pires applications, "[icon] Micael Pires / Account" and "[icon] Micael
+Pires / Application", in English and Portuguese, with their two parts in `…/brand/part/icon` and `…/brand/part/phrase`
+for the header's two links), `account/name/` and `application/name/` (their phrases), `email/` (with its labeled QR codes
 and business cards), `website/` and `email/` QR codes on their own, `background/`, `text/separator/` and one folder per
-character (`a/`, `at-sign/`, `full-stop/`…).
+character (`a/`, `at-sign/`, `full-stop/`, `solidus/`…).
 
 In the package they are in `distribution/<item>/…`, exported as `@sharadox/micael-pires-brand-web-library/source/<item>/…`
 (the files) and `@sharadox/micael-pires-brand-web-library/<item>/…` (the component):
