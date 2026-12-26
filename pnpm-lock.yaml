@@ -9,12 +9,12 @@ importers:
   .:
     dependencies:
       '@sharadox/web-library':
-        specifier: ^0.11.1
-        version: 0.11.1
+        specifier: ^0.12.1
+        version: 0.12.1
     devDependencies:
       '@sharadox/brand-generator-web-library':
-        specifier: 0.3.1-development.36
-        version: 0.3.1-development.36
+        specifier: ^0.3.1
+        version: 0.3.1
       '@sharadox/es-lint-configuration-web-library':
         specifier: ^0.1.4
         version: 0.1.4(eslint@9.39.5)(typescript@6.0.3)
@@ -453,8 +453,8 @@ packages:
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
-  '@sharadox/brand-generator-web-library@0.3.1-development.36':
-    resolution: {integrity: sha512-gnlWMo/NDnyxhMkrou4lD46YmSttGA6okzPE/7fh7fT+ZftrzfI8zczEqx5grdInH19Wf2QzQiW/8+cDWoB0Sg==}
+  '@sharadox/brand-generator-web-library@0.3.1':
+    resolution: {integrity: sha512-Z8Gs+hDPfUqnSOv2j6mXzTbVpFe1E1WExTFnKjI+Jj6SIdF6dMKfqik0puZthIYzc2+nJ2ImCFEwU3J0H8wcVw==}
     engines: {node: '>=26'}
     hasBin: true
 
@@ -500,8 +500,8 @@ packages:
       '@vitest/coverage-v8': '>=5'
       vitest: '>=5'
 
-  '@sharadox/web-library@0.11.1':
-    resolution: {integrity: sha512-8DZLPOh45wG/e0sdfR+dKEX33pOZzV5bNOfPS5MwQTu41mj+NyE4OWqO2XElacMUSA1EBhGF4Gpt5XVz/NWsaQ==}
+  '@sharadox/web-library@0.12.1':
+    resolution: {integrity: sha512-RogkNUiR4hgkU/AGVyH5cVTG/BrNdzXSiVk92COAxRN//EIwnFWTWzCIekw8KV+IQyr5qZscoljxUc4EnmAqOg==}
     engines: {node: '>=26'}
 
   '@shikijs/engine-oniguruma@3.23.0':
@@ -1888,7 +1888,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@sharadox/brand-generator-web-library@0.3.1-development.36':
+  '@sharadox/brand-generator-web-library@0.3.1':
     dependencies:
       harfbuzzjs: 1.6.4
       opentype.js: 2.0.2
@@ -1931,7 +1931,7 @@ snapshots:
       - oxc-transform-react
       - vite
 
-  '@sharadox/web-library@0.11.1': {}
+  '@sharadox/web-library@0.12.1': {}
 
   '@shikijs/engine-oniguruma@3.23.0':
     dependencies:
