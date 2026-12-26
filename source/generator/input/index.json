@@ -531,65 +531,161 @@
           }
         }
       }
+    },
+    {
+      "name": "account/name",
+      "directions": [
+        "left-to-right"
+      ],
+      "typefaces": [
+        "sans-serif"
+      ],
+      "weights": [
+        "emphasis"
+      ],
+      "casings": [
+        "emphasis"
+      ],
+      "colorStyles": [
+        "black",
+        "white"
+      ],
+      "palettes": [
+        "brand"
+      ],
+      "exports": {
+        "png": true
+      }
+    },
+    {
+      "name": "application/name",
+      "directions": [
+        "left-to-right"
+      ],
+      "typefaces": [
+        "sans-serif"
+      ],
+      "weights": [
+        "emphasis"
+      ],
+      "casings": [
+        "emphasis"
+      ],
+      "colorStyles": [
+        "black",
+        "white"
+      ],
+      "palettes": [
+        "brand"
+      ],
+      "exports": {
+        "png": true
+      }
     }
   ],
-  "logotype": {
-    "phrase": "name",
-    "palette": "brand",
-    "gap": 8,
-    "addGap": 8,
-    "add": [],
-    "directions": [
-      "left-to-right",
-      "right-to-left",
-      "top-to-bottom",
-      "bottom-to-top"
-    ],
-    "cornerStyles": [
-      "square",
-      "rounded",
-      "circle"
-    ],
-    "colorStyles": [
-      "black",
-      "white"
-    ],
-    "exports": {
-      "png": true
-    },
-    "backgrounds": {
-      "cornerStyles": [
-        "square"
+  "logotype": [
+    {
+      "phrase": "name",
+      "palette": "brand",
+      "gap": 8,
+      "addGap": 8,
+      "add": [],
+      "directions": [
+        "left-to-right",
+        "right-to-left",
+        "top-to-bottom",
+        "bottom-to-top"
       ],
-      "canvases": {
-        "padded": [
-          "black",
-          "white"
+      "cornerStyles": [
+        "square",
+        "rounded",
+        "circle"
+      ],
+      "colorStyles": [
+        "black",
+        "white"
+      ],
+      "exports": {
+        "png": true
+      },
+      "backgrounds": {
+        "cornerStyles": [
+          "square"
         ],
-        "1x1": [
-          "black",
-          "white"
-        ],
-        "16x9": [
-          "black",
-          "white"
-        ],
-        "9x16": [
-          "black",
-          "white"
-        ],
-        "business-card": {
-          "colorStyles": [
+        "canvases": {
+          "padded": [
             "black",
             "white"
           ],
-          "directions": [
-            "left-to-right"
-          ]
+          "1x1": [
+            "black",
+            "white"
+          ],
+          "16x9": [
+            "black",
+            "white"
+          ],
+          "9x16": [
+            "black",
+            "white"
+          ],
+          "business-card": {
+            "colorStyles": [
+              "black",
+              "white"
+            ],
+            "directions": [
+              "left-to-right"
+            ]
+          }
         }
       }
+    },
+    {
+      "folder": "account-logotype",
+      "phrase": "account/name",
+      "palette": "brand",
+      "phrasePalette": "brand",
+      "gap": 8,
+      "addGap": 8,
+      "directions": [
+        "left-to-right"
+      ],
+      "cornerStyles": [
+        "square"
+      ],
+      "colorStyles": [
+        "black",
+        "white"
+      ],
+      "exports": {
+        "png": true
+      },
+      "parts": true
+    },
+    {
+      "folder": "application-logotype",
+      "phrase": "application/name",
+      "palette": "brand",
+      "phrasePalette": "brand",
+      "gap": 8,
+      "addGap": 8,
+      "directions": [
+        "left-to-right"
+      ],
+      "cornerStyles": [
+        "square"
+      ],
+      "colorStyles": [
+        "black",
+        "white"
+      ],
+      "exports": {
+        "png": true
+      },
+      "parts": true
     }
-  },
+  ],
   "characters": {
     "exports": {
       "png": true
